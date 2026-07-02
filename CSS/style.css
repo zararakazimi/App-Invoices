@@ -1,0 +1,281 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+/* Navbar */
+
+nav{
+    background:#2563eb;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+/* Sections */
+
+.form-section,
+.table-section{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+/* Form */
+
+form{
+    display:grid;
+    gap:15px;
+}
+
+input,
+textarea,
+select{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+textarea{
+    resize:vertical;
+    min-height:80px;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:12px;
+    text-align:left;
+    border-bottom:1px solid #ddd;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+}
+
+tr:hover{
+    background:#f2f2f2;
+}
+
+/* Action Buttons */
+
+.edit-btn{
+    background:#f59e0b;
+    margin-right:8px;
+}
+
+.delete-btn{
+    background:#dc2626;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+}
+
+table{
+    font-size:14px;
+}
+
+}
+
+#loadClientsBtn{
+    background: #10b981;
+    margin-top: 10px;
+}
+
+#loadClientsBtn:hover{
+    background: #059669;
+}
+
+button{
+    transition: all 0.2s ease;
+}
+
+button:active{
+    transform: scale(0.98);
+}
+
+/* Load Button */
+#loadClientsBtn{
+    background: #10b981;
+    width: 100%;
+}
+
+#loadClientsBtn:hover{
+    background: #059669;
+}
+
+body {
+    background: #f4f6fb;
+    font-family: Arial, sans-serif;
+}
+
+/* NAV */
+nav {
+    background: #111827;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+nav a:hover {
+    opacity: 1;
+}
+
+/* DASHBOARD GRID */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+/* CARD STYLE */
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* COLOR ACCENTS */
+#totalClients {
+    border-left: 6px solid #3b82f6;
+}
+
+#totalInvoices {
+    border-left: 6px solid #f59e0b;
+}
+
+#totalRevenue {
+    border-left: 6px solid #10b981;
+}
+
+#paidStats {
+    border-left: 6px solid #ef4444;
+}
+
+/* QUOTE SECTION */
+.quote {
+    margin: 30px auto;
+    width: 85%;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.quote p {
+    font-size: 22px;
+    font-style: italic;
+}
+
+.quote small {
+    display: block;
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
